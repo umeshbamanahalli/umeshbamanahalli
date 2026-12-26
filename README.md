@@ -18,4 +18,4 @@ Currently looking for entry-level Backend Developer / Software Engineer roles.
 ### Links
 - LinkedIn: [linkedin.com](https://linkedin.com)
 - LeetCode: https://leetcode.com/u/QQ9hoUwsNd/
-- Email: your.email@example.com
+- Email: umeshbamanahalli91@gmail.com
