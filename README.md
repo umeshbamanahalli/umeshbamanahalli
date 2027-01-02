@@ -1,6 +1,6 @@
 # Umesh Bamanahalli
 
-B.Tech Computer Science student focused on backend development with Java and Spring Boot. I enjoy designing relational databases, building REST APIs, and solving algorithmic problems.
+B.Tech Computer Science and Engineering student focused on backend development with Java and Spring Boot. I enjoy designing relational databases, building REST APIs, and solving algorithmic problems.
 
 Currently looking for entry-level Backend Developer / Software Engineer roles.
 
